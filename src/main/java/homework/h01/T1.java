@@ -2,9 +2,11 @@ package homework.h01;
 
 // base
 // https://leetcode.com/problems/smallest-even-multiple/
-class Solution {
+public class T1 {
+  class Solution {
     public int smallestEvenMultiple(int n) {
 
-        return n % 2 == 0 ? n : n * 2;
+      return n % 2 == 0 ? n : n * 2;
     }
+  }
 }
